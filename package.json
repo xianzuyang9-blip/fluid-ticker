@@ -1,0 +1,33 @@
+{
+  "name": "@fluidwallet/fluid-ticker",
+  "version": "1.1.3",
+  "description": "Fluid Wallet Ticker API client — crypto spot prices with 11 fallback sources, free tier included",
+  "keywords": ["crypto", "price", "ticker", "bitcoin", "ethereum", "defi", "api"],
+  "author": "fluidbase9",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "bin": "./dist/cli.js",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc && chmod +x dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fluidbase9/fluidwalletbase.git",
+    "directory": "packages/fluid-ticker"
+  },
+  "homepage": "https://fluidnative.com/ticker",
+  "bugs": "https://github.com/fluidbase9/fluidwalletbase/issues",
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

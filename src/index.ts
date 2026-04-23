@@ -1,0 +1,20 @@
+export { FluidTicker } from './client.js';
+export type {
+  FluidTickerOptions,
+  FluidTickerError,
+  TickerTier,
+  PriceData,
+  PriceResponse,
+  BatchPriceResponse,
+  CoinMarket,
+  MarketsResponse,
+  TrendingCoin,
+  TrendingResponse,
+  SearchResult,
+  SearchResponse,
+  MarketChart,
+  ChartResponse,
+  GlobalData,
+  GlobalResponse,
+  PriceMeta,
+} from './types.js';
