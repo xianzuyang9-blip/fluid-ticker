@@ -1,7 +1,7 @@
 # @fluidwallet/fluid-ticker
 
 **Crypto spot prices for traders, developers, and AI agents.**  
-11 fallback sources · median-aggregated · 100 free calls/month · no signup · pay in USDC on Base.
+Powered by Fluid Wallet · 100 free calls/month · no signup · pay in USDC on Base.
 
 ```bash
 npx @fluidwallet/fluid-ticker@latest
@@ -27,20 +27,7 @@ Opens `localhost:5173` with live BTC, ETH, SOL prices instantly.
 
 ## For Traders
 
-Fluid Ticker pulls prices from **11 sources simultaneously** and returns a median-aggregated value — meaning no single exchange can skew the price you see.
-
-**Sources used (in priority order):**
-1. Binance
-2. Kraken
-3. Coinbase
-4. CoinCap
-5. CoinPaprika
-6. DexScreener
-7. Jupiter (Solana DEX)
-8. GeckoTerminal
-9. Pyth Network (on-chain oracle)
-10. Odos
-11. CoinLore
+Fluid Ticker is powered by **Fluid Wallet's proprietary price infrastructure** — prices are aggregated and validated across multiple layers so no single source can skew what you see. You get accurate, reliable spot prices with built-in redundancy.
 
 **Supported coins:** BTC, ETH, SOL, BNB, AVAX, ADA, UNI, AAVE, INJ, RAY, JUP, OP, ARB, DOT, NEAR, ATOM, and 100+ more via coin ID.
 
