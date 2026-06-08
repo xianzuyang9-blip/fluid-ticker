@@ -22,11 +22,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/fluidbase9/fluidwalletbase.git",
-    "directory": "packages/fluid-ticker"
+    "url": "git+https://github.com/fluidbase9/fluid-ticker.git"
   },
   "homepage": "https://fluidnative.com/ticker",
-  "bugs": "https://github.com/fluidbase9/fluidwalletbase/issues",
+  "bugs": {
+    "url": "https://github.com/fluidbase9/fluid-ticker/issues"
+  },
   "devDependencies": {
     "typescript": "^5.6.3"
   }
